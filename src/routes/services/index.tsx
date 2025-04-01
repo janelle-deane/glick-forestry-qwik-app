@@ -1,49 +1,52 @@
 import { component$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
 
-import Infobox from "C:/Users/Janelle/glick-forestry-qwik-app/src/components/starter/infobox/infobox";
+import { Accordion } from "~/components/starter/accordian/accordian";
 import { TractorLogo } from "~/components/starter/icons/tractor";
 import { TreesLogo } from "~/components/starter/icons/trees";
-
-// export default component$(() => {
-//     return <section class="section bright"> Services</section>;
-// });
+import { DocumentLogo } from "~/components/starter/icons/document";
+import { PileLogo } from "~/components/starter/icons/pile";
 
 
 export default component$(() => {
   return (
     <>
-      <div class="container container-center container-spacing-xl">
+      <h3 class="container container-center container-spacing-xl">
         Services
-      </div>
+      </h3>
 
       <div class="container container-flex">
-        <Infobox>
-            <div q:slot="title" class="">
-                Homeowner Consulting 
-            </div>
-        </Infobox> 
-        <div>
-            <TractorLogo height={32} width={40} />
-            <Infobox>
-                <div q:slot="title" class="">
-                    Field, Brush and Fuels Mowing
-                </div>
-            </Infobox>
-        </div>
-        <div>
-            <TreesLogo height={32} width={32}/>
-            <Infobox>
-                <div q:slot="title" class="">
-                    Tree Thinning and Trimming
-                </div>
-        </Infobox>
-        </div>
-        <Infobox>
-            <div q:slot="title" class="">
-                Hand Piling
-            </div>
-        </Infobox>
+        <Accordion>
+          <div q:slot="title">
+            <DocumentLogo height={32} width={32} />
+            <span class="">Homeowner Consulting</span>
+          </div>
+          <p q:slot="content">test test test test test test test</p>
+        </Accordion>
+
+        <Accordion>
+          <div q:slot="title">
+           <TractorLogo height={32} width={40} />
+            <span class=""> Field, Brush and Fuels Mowing</span>
+          </div>
+          <p q:slot="content">test test test test test test test</p>
+        </Accordion>        
+
+        <Accordion>
+          <div q:slot="title">
+            <TreesLogo height={32} width={32} />
+            <span class="">Tree Thinning and Trimming</span>
+          </div>
+          <p q:slot="content">test test test test test test test</p>
+        </Accordion> 
+
+        <Accordion>
+          <div q:slot="title">
+            <PileLogo height={32} width={32} />
+            <span class="">Hand Piling</span>
+          </div>
+          <p q:slot="content">test test test test test test test</p>
+        </Accordion> 
       </div>
     </>
   );
