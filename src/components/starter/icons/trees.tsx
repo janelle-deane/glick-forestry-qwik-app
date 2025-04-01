@@ -1,0 +1,17 @@
+export const TreesLogo = ({
+    width = 32,
+    height = 32,
+  }: {
+    width?: number;
+    height?: number;
+  }) => (
+
+    <svg 
+        xmlns="http://www.w3.org/2000/svg" 
+        width={width} 
+        height={height}
+        viewBox="0 0 24 24">
+            <path fill="#212529" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5l3-3l3 3m-6 5l3-3l3 3m-3 2V2M2 15l3-3l3 3m-6 5l3-3l3 3m-3 2V12m11 3l3-3l3 3m-6 5l3-3l3 3m-3 2V12"
+    />
+    </svg>
+  );
