@@ -8,9 +8,24 @@ export default component$(() => {
         <div class="container container-center">
             <p>
                 Our team is comprised of a husband and wife power couple! 
-                Lucas has 15 years of forestry experience and loves talking to landowners about trees and land management. 
-                Janelle is also no stranger to fuels management either, during college she worked for 3 years at a Forest Fire Research lab. 
+
+                Lucas was raised in Sisters, Oregon and experienced wildfires affects firsthand in his community. 
+                He has 15 years of forestry experience and loves talking to landowners about trees and land management. 
+                 His background comes from a BS in Forest Management from Oregon State University and is a certifitied Silverculterist. 
+                
+                
+                Janelle is also no stranger to fuels management either, during college she worked at a Forest Fire Research lab and a BS in Biology from the University of Washington. 
+
+                Together, they own property in the Columbia River Gorge and understand the priority of protecting property from the risk of wildfire in a fire prone ecosystem. 
+                By living in fire prone communities, Janelle and Lucas have seen the impact that fire prepation can have for landowners. 
+                They both share the desire to improve their communitoies saftey, preparedness and relisency to wildfires. 
+                Recongizing the risk to their local communities, Lucas and Janelle started Glick Forestry to take steps to increase community preparedness. 
+                
+                We have all choosen to live with the risk of wildfire because 
+                We all love living in Central Oregon and Columbia River Gorge areas fire prone areas
+                
+             
             </p>
         </div>
         </section>;
-});
+}); 
