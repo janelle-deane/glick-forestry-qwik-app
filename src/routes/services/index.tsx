@@ -6,13 +6,17 @@ import { TractorLogo } from "~/components/starter/icons/tractor";
 import { TreesLogo } from "~/components/starter/icons/trees";
 import { DocumentLogo } from "~/components/starter/icons/document";
 import { PileLogo } from "~/components/starter/icons/pile";
-import servicesCss from './services.css?inline'
+import servicesCss from './services.css?inline';
+import TractorMowing from '~/media/tractorMowing.jpg?jsx';
 
 
 export default component$(() => {
   useStyles$(servicesCss);
   return (
     <>
+      <div class="image-wrapper hero">
+        <TractorMowing />
+      </div>
       <h3 class="container container-center container-spacing-xl">
         Services
       </h3>
