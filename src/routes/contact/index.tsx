@@ -7,10 +7,10 @@ export default component$(() => {
     return <section class="section bright">
             <div class="image-wrapper">
               <CoolTreeImage/> 
-            </div>
-            <h3 class="container container-center container-spacing-xl">
+              <h3 class="container container-center hero-text">
                 Contact Us
-            </h3>
+              </h3>
+            </div>
             <div class="container container-center">
                 <a href="mailto:glickforestry@gmail.com">glickforestry@gmail.com</a>
             </div>
