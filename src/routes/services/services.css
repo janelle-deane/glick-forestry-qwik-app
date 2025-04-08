@@ -1,3 +1,23 @@
+.hero {
+    height: 80vh;
+    overflow-y: hidden;
+}
+.hero img{
+    transform: translateY(-109px);
+}
+@media screen and (max-width: 768px) {
+    .hero {
+        height: 50vh;
+    }
+}
+@media screen and (max-width: 460px) {
+    .hero {
+        height: 35vh;
+    }
+    .hero img{
+        transform: translateY(-50px);
+    }
+}
 @media screen and (min-width: 768px) {
     .container.container-flex {
         flex-wrap: wrap;
