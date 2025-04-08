@@ -40,7 +40,7 @@ export default component$(() => {
         <Accordion>
           <div q:slot="title">
            <TractorLogo height={32} width={40} />
-            <span class=""> Field, Brush and Fuels Mowing</span>
+            <span class=""> Brush and Fuels Mowing</span>
           </div>
           <p q:slot="content" class="container container-center">
             Native brush and grass can provide nice landscaping, privacy and bird habitat but if not managed and not stargically located it can present extreme risk to your property. 
