@@ -5,7 +5,7 @@ import contactCss from './contact.css?inline'
 export default component$(() => {
     useStyles$(contactCss);
     return <section class="section bright">
-            <div class="image-wrapper container-center">
+            <div class="image-wrapper">
               <CoolTreeImage/> 
             </div>
             <h3 class="container container-center container-spacing-xl">
