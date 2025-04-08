@@ -1,14 +1,18 @@
-import { component$ } from "@builder.io/qwik";
+import { component$, useStyles$ } from "@builder.io/qwik";
 import DSC09678_Original from '~/media/DSC09678_Original.jpg?jsx';
+import aboutCss from './about.css?inline'
 
 export default component$(() => {
+  useStyles$(aboutCss);
+
     return <section class="section bright">
         <div class='image-wrapper'>
             <DSC09678_Original />
+            <h3 class="container container-center hero-text">
+                Glick Forestry's Story
+            </h3> 
         </div>
-        <h3 class="container container-center container-spacing-xl">
-            Glick Forestry's Story
-        </h3> 
+
         <div class="container container-center">
             <p>
                 Our team is comprised of a husband and wife power couple! 
