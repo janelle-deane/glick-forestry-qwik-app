@@ -1,7 +1,11 @@
 import { component$ } from "@builder.io/qwik";
+import DSC09678_Original from '~/media/DSC09678_Original.jpg?jsx';
 
 export default component$(() => {
     return <section class="section bright">
+        <div class='image-wrapper'>
+            <DSC09678_Original />
+        </div>
         <h3 class="container container-center container-spacing-xl">
             Glick Forestry's Story
         </h3> 
