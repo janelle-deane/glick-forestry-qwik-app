@@ -16,10 +16,11 @@ export default component$(() => {
     <>
       <div class="image-wrapper hero">
         <TractorMowing />
+        <h3 class="container container-center hero-text">
+          Services
+        </h3>
       </div>
-      <h3 class="container container-center container-spacing-xl">
-        Services
-      </h3>
+
 
       <div class="container container-flex container-center">
         <Accordion>
