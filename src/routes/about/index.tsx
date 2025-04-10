@@ -22,18 +22,16 @@ export default component$(() => {
                  His background comes from a BS in Forest Management from Oregon State University and is a certifitied Silverculterist. 
                 
                 <br/>
-                Janelle is also no stranger to fuels management either, during college she worked at a Forest Fire Research lab and a BS in Biology from the University of Washington. 
+                Janelle is also no stranger to fuels management either, during college she worked at a Forest Fire Research lab and has a BS in Biology from the University of Washington. 
                 <br/>
                 Together, they own property in the Columbia River Gorge and understand the priority of protecting property from the risk of wildfire in a fire prone ecosystem. 
                 By living in fire prone communities, Janelle and Lucas have seen the impact that fire prepation can have for landowners. 
                 They both share the desire to improve their communities saftey, preparedness and relisency to wildfires. 
                 Recongizing the risk to their local communities, Lucas and Janelle started Glick Forestry to take steps to increase community preparedness. 
                 <br/>
-                We have all choosen to live with the risk of wildfire because 
-                We all love living in Central Oregon and Columbia River Gorge areas fire prone areas
-                
-             
             </p>
+            {/* We have all choosen to live with the risk of wildfire because 
+                We all love living in Central Oregon and Columbia River Gorge areas fire prone areas */}
         </div>
         </section>;
 }); 
