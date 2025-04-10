@@ -8,7 +8,7 @@ export const Accordion = component$(() => {
   return (
     <div class="accordion">
       <div class="titleBar" onClick$={() => (isOpen.value = !isOpen.value)}>
-        <Slot name="title" /> <div class="arrow">{isOpen.value ? '▼' : '▶︎'}</div>
+        <Slot name="title" /> <div class="arrow">{isOpen.value ? <div class="upside-arrow">⌵</div> :'⌵'}</div>
       </div>
       {isOpen.value && <Slot name="content"/>}
     </div>
