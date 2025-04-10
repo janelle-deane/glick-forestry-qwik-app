@@ -6,9 +6,9 @@ export const Accordion = component$(() => {
   useStyles$(accordionCss);
   const isOpen = useSignal(false);
   return (
-    <div class="container container-center">
+    <div class="accordion">
       <div class="titleBar" onClick$={() => (isOpen.value = !isOpen.value)}>
-        <Slot name="title" /> {isOpen.value ? '▼' : '▶︎'}
+        <Slot name="title" /> <div class="arrow">{isOpen.value ? '▼' : '▶︎'}</div>
       </div>
       {isOpen.value && <Slot name="content"/>}
     </div>
