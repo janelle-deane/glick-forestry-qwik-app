@@ -1,6 +1,7 @@
 .accordion{
     width: calc(40vw - 30px);
     padding: 10px;
+    outline: 1px solid black;
 }
 .titleBar{
     display: flex;
@@ -10,9 +11,15 @@
 .titleBar span{
     padding: 0 10px;
     font-size: 20px;
+    /* text-decoration: underline; */
 }
 .arrow {
-    padding: 16px 0 0 0;
+    padding: 8px 0 0 0;
+    font-size: 30px;
+}
+.upside-arrow{
+    transform: rotate(180deg);
+    padding: 10px 0;
 }
 
 @media screen and (max-width: 768px) {
