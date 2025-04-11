@@ -2,7 +2,7 @@
     width: calc(40vw - 30px);
     padding: 10px;
     border: 1px solid black;
-    border-radius: 2px;
+    border-radius: 5px;
 }
 .titleBar{
     display: flex;
@@ -26,6 +26,7 @@
 @media screen and (max-width: 768px) {
     .accordion{
         width: calc(80vw - 30px);
+        margin: 10px; 
         padding: 10px;
     }
 }
