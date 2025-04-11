@@ -1,7 +1,8 @@
 .accordion{
     width: calc(40vw - 30px);
     padding: 10px;
-    outline: 1px solid black;
+    border: 1px solid black;
+    border-radius: 2px;
 }
 .titleBar{
     display: flex;
