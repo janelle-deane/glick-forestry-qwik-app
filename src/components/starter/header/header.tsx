@@ -1,4 +1,5 @@
 import { component$ } from "@builder.io/qwik";
+import { GlickLogo } from "../icons/glicklogo";
 import styles from "./header.module.css";
 
 export default component$(() => {
@@ -7,7 +8,8 @@ export default component$(() => {
       <div class={["container", styles.wrapper]}>
         <div class={styles.logo}>
           <a href="/" title="home">
-            Glick Forestry
+            <GlickLogo/>
+            <span>Glick Forestry</span>
           </a>
         </div>
         <ul>
