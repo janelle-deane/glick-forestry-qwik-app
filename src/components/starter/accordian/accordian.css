@@ -7,15 +7,14 @@
 .titleBar{
     display: flex;
     margin: 0 auto;
-    justify-content: center;
+    justify-self: center;
+    line-height: 32px;
 }
 .titleBar span{
     padding: 0 10px;
-    font-size: 20px;
-    /* text-decoration: underline; */
+    font-size: 25px;
 }
 .arrow {
-    padding: 8px 0 0 0;
     font-size: 30px;
 }
 .upside-arrow{
