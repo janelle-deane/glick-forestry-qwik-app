@@ -8,10 +8,9 @@
 .logo {
   display: inline-block;
 }
-.logo a {
-  display: block;
+.logo a span{
+  display: none;
 }
-
 .header ul {
   margin: 0;
   padding: 0;
@@ -21,7 +20,7 @@
 }
 
 .header li {
-  display: none;
+  display: inline-block;
   margin: 0;
   padding: 0;
   font-size: 0.7rem;
@@ -40,7 +39,11 @@
   color: var(--qwik-dark-purple);
 }
 @media (min-width: 450px) {
-  .header li {
-    display: inline-block;
+  .logo a span {
+    display: inline-flex;
+    align-items: center;
+    font-size: 20px;
+    position: relative;
+    bottom: 5px;
   }
 }
