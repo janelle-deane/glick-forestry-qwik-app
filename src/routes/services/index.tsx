@@ -34,7 +34,7 @@ export default component$(() => {
               At the conclusion of our visit we will then prepare a management plan which could include a multiphased approach for reducing wildfire risk, methodially for achieving landowner goals, and timeline for complition. 
               Often times, the management plan created for your property can be used to apply for grants and cost shares programs that would pay for our services. 
 
-              This service is a A-Z product to learning property's about risk to implemention which can save you time and money on costly mistakes or property loss. 
+              This service is a A-Z product from learning about your property's risk to implementation which can save you time and money on costly mistakes or property loss.
             </p>
           </Accordion>
         </div>
@@ -45,11 +45,11 @@ export default component$(() => {
               <span class="">Brush and Fuels Mowing</span>
             </div>
             <p q:slot="content" class="accordion-content">
-              Native brush and grass can provide nice landscaping, privacy and bird habitat but if not managed and not stargically located it can present extreme risk to your property. 
-              As a solution to manage native vegetation on your property mowing provides a viable solution to protecting your property. 
+              Native brush and grass can provide nice landscaping, privacy and wildlife habitat but if not managed and not strategically located it can present extreme risk to your property. 
+              As a solution to manage vegetation on your property, mowing provides a viable solution to protecting your property. 
               We provide a variety of mowing techniques ranging from full cutting to a mosaic approach leaving desired native vegetation. 
-              Brush mowing is an effective fuels reduction technique that rearranges fuels to lower fire intensity and flame length. 
-              Mowing results in the brush mulched which enriches soil and controls dust and noixious weed spread. 
+              Brush mowing is an effective fuels reduction technique that rearranges fuels in order to lower fire intensity and flame length. 
+              Mowing results in the brush mulched which enriches soil nutrients, controls dust and noixious weed spread. 
             </p>
           </Accordion>        
         </div>
@@ -60,7 +60,7 @@ export default component$(() => {
               <span class="">Tree Thinning and Trimming</span>
             </div>
             <p q:slot="content" class="accordion-content">
-              Tree thinning and trimming is achieved by selecting desired trees to reduce stand density and raising the canopy height. 
+              Tree thinning and trimming is achieved by selecting desired trees to protect by reducing stand density around it and raise the residual canopy height. 
               This method is achieved by hand thinning and trimming with chainsaws.   
               Tree thinning and trimming will increase redual tree's health, vigor and resistance to fire, insect and diease mortality. 
               Slash/debris created from this step can be hand or machine pile or lopped and scattered. 
@@ -74,10 +74,10 @@ export default component$(() => {
               <span class="">Hand Piling</span>
             </div>
             <p q:slot="content" class="accordion-content">
-              Debris done with sweat and lot of muscle. 
-              Debris resulting from tree thinning, trimming or hand brush grubbing would be cut and piled. 
-              The size of piles is determined by the landowner disable preference, ie burn, chipping, or tp leave in place. 
-              If pile burning is preferred then the size of pile is determined county burn restrictions. 
+              Debris piling done with sweat and lot of muscle. 
+              Debris resulting from tree thinning, trimming or hand brush grubbing would be cut and hand piled. 
+              The size of piles is determined by the landowner disposal preference, ie burn, chipping, or leave in place. 
+              If pile burning is preferred then the size of pile is determined by your county pile burn restrictions. 
               Additional charges could apply if  pile location is significantly further from treatment location. 
             </p>
           </Accordion> 
