@@ -17,12 +17,12 @@ export default component$(() => {
             <p>
                 Our team is comprised of a husband and wife power couple! 
                 <br/>
-                Lucas was raised in Sisters, Oregon and experienced wildfires affects firsthand in his community. 
+                Lucas was raised in Sisters, Oregon and experienced wildfires effects firsthand in his community. 
                 He has 15 years of forestry experience and loves talking to landowners about trees and land management. 
-                 His background comes from a BS in Forest Management from Oregon State University and is a certifitied Silverculterist. 
+                 His background comes from a BS in Forest Management from Oregon State University and is a certified Silviculturist. 
                 
                 <br/>
-                Janelle is also no stranger to fuels management either, during college she worked at a Forest Fire Research lab and has a BS in Biology from the University of Washington. 
+                Janelle is no stranger to fuels management either, during college she worked at a Forest Fire Research lab and has a BS in Biology from the University of Washington. 
                 <br/>
                 Together, they own property in the Columbia River Gorge and understand the priority of protecting property from the risk of wildfire in a fire prone ecosystem. 
                 By living in fire prone communities, Janelle and Lucas have seen the impact that fire prepation can have for landowners. 
