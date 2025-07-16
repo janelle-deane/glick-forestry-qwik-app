@@ -16,9 +16,7 @@ export default component$(() => {
     <>
       <div class="image-wrapper hero">
         <TractorMowing />
-        <h3 class="container container-center hero-text">
-          Services
-        </h3>
+        <h3 class="container container-center hero-text">Services</h3>
       </div>
 
       <div class="container container-flex container-center">
@@ -28,30 +26,43 @@ export default component$(() => {
               <DocumentLogo height={32} width={32} />
               <span class="">Homeowner Consulting</span>
             </div>
-            <p q:slot="content"class="accordion-content">
-              This is our first step in our process which includes a site visit to evualate the current risk of your property. 
-              During this visit we will investigate your property for high risk areas, discuss defensible space needs, and treatments for reducing fuel loads. 
-              At the conclusion of our visit we will then prepare a management plan which could include a multiphased approach for reducing wildfire risk, methodially for achieving landowner goals, and timeline for complition. 
-              Often times, the management plan created for your property can be used to apply for grants and cost shares programs that would pay for our services. 
-
-              This service is a A-Z product from learning about your property's risk to implementation which can save you time and money on costly mistakes or property loss.
+            <p q:slot="content" class="accordion-content">
+              This is our first step in our process which includes a site visit
+              to evaluate the current risk of your property to fire. During this
+              visit we will investigate your property for high-risk areas,
+              discuss defensible space needs, and treatments for reducing fuel
+              loads. At the conclusion of our visit, we will then prepare a
+              management plan which could include a multiphase approach for
+              reducing wildfire risk, methodically for achieving landowner
+              goals, and timeline for completion. Often, the management plan
+              created for your property can be used to apply for grants and cost
+              shares programs that would pay for our services. This service is a
+              A-Z product from learning about your property's risk to
+              implementation which can save you time and money on costly
+              mistakes or property loss.
             </p>
           </Accordion>
         </div>
         <div>
           <Accordion>
             <div q:slot="title">
-            <TractorLogo height={32} width={40} />
+              <TractorLogo height={32} width={40} />
               <span class="">Brush and Fuels Mowing</span>
             </div>
             <p q:slot="content" class="accordion-content">
-              Native brush and grass can provide nice landscaping, privacy and wildlife habitat but if not managed and not strategically located it can present extreme risk to your property. 
-              As a solution to manage vegetation on your property, mowing provides a viable solution to protecting your property. 
-              We provide a variety of mowing techniques ranging from full cutting to a mosaic approach leaving desired native vegetation. 
-              Brush mowing is an effective fuels reduction technique that rearranges fuels in order to lower fire intensity and flame length. 
-              Mowing results in the brush mulched which enriches soil nutrients, controls dust and noixious weed spread. 
+              Native brush and grass can provide nice landscaping, privacy and
+              wildlife habitat but if not managed and not strategically located
+              it can present extreme risk to your property. As a solution to
+              manage vegetation on your property, mowing provides a viable
+              solution to protecting your property. We provide a variety of
+              mowing techniques ranging from full cutting to a mosaic approach
+              leaving desired native vegetation. Brush mowing is an effective
+              fuels reduction technique that rearranges fuels in order to lower
+              fire intensity and flame length. Mowing results in the brush
+              mulched which enriches soil nutrients, controls dust and noixious
+              weed spread.
             </p>
-          </Accordion>        
+          </Accordion>
         </div>
         <div>
           <Accordion>
@@ -60,12 +71,15 @@ export default component$(() => {
               <span class="">Tree Thinning and Trimming</span>
             </div>
             <p q:slot="content" class="accordion-content">
-              Tree thinning and trimming is achieved by selecting desired trees to protect by reducing stand density around it and raise the residual canopy height. 
-              This method is achieved by hand thinning and trimming with chainsaws.   
-              Tree thinning and trimming will increase redual tree's health, vigor and resistance to fire, insect and diease mortality. 
-              Slash/debris created from this step can be hand or machine pile or lopped and scattered. 
+              Tree thinning and trimming is achieved by selecting desired trees
+              to protect by reducing stand density around it and raising the
+              residual canopy height. This method is achieved by hand thinning
+              and trimming with chainsaws. Tree thinning and trimming will
+              increase residual tree's health, vigor and resistance to fire,
+              insect and disease mortality. Slash/debris created from this step
+              can be hand or machine pile or lopped and scattered.
             </p>
-          </Accordion> 
+          </Accordion>
         </div>
         <div>
           <Accordion>
@@ -74,13 +88,16 @@ export default component$(() => {
               <span class="">Hand Piling</span>
             </div>
             <p q:slot="content" class="accordion-content">
-              Debris piling done with sweat and lot of muscle. 
-              Debris resulting from tree thinning, trimming or hand brush grubbing would be cut and hand piled. 
-              The size of piles is determined by the landowner disposal preference, ie burn, chipping, or leave in place. 
-              If pile burning is preferred then the size of pile is determined by your county pile burn restrictions. 
-              Additional charges could apply if  pile location is significantly further from treatment location. 
+              Debris piling done with sweat and a lot of muscle. Debris
+              resulting from tree thinning, trimming or hand brush grubbing
+              would be cut and hand piled. The size of piles is determined by
+              the landowner disposal preference, i.e. burn, chipping, or leave
+              in place. If pile burning is preferred, then the size of the pile
+              is determined by your county pile burn restrictions. Additional
+              charges could apply if pile location is significantly further from
+              treatment location.
             </p>
-          </Accordion> 
+          </Accordion>
         </div>
       </div>
     </>
