@@ -33,7 +33,7 @@ export default component$(() => {
           fire prone ecosystem. By living in fire prone communities, Janelle and
           Lucas have seen the impact that fire preparation can have for
           landowners. They both share the desire to improve their community's
-          safety, preparedness and residency to wildfires. Recognizing the risk
+          safety, preparedness and resiliency to wildfires. Recognizing the risk
           to their local communities, Lucas and Janelle started Glick Forestry
           to take steps to increase community preparedness.
           <br />
