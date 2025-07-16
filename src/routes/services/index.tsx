@@ -51,16 +51,16 @@ export default component$(() => {
             </div>
             <p q:slot="content" class="accordion-content">
               Native brush and grass can provide nice landscaping, privacy and
-              wildlife habitat but if not managed and not strategically located
-              it can present extreme risk to your property. As a solution to
-              manage vegetation on your property, mowing provides a viable
-              solution to protecting your property. We provide a variety of
-              mowing techniques ranging from full cutting to a mosaic approach
-              leaving desired native vegetation. Brush mowing is an effective
-              fuels reduction technique that rearranges fuels in order to lower
-              fire intensity and flame length. Mowing results in the brush
-              mulched which enriches soil nutrients, controls dust and noixious
-              weed spread.
+              wildlife habitat to your property; but if not managed and not
+              strategically located it can become a fuel hazard. Mowing can
+              provide a solution to managing vegetation on your property in
+              order to protect it from wildfire. We provide a variety of mowing
+              techniques ranging from full cutting to a mosaic approach leaving
+              only desired native vegetation. Brush mowing is an effective fuels
+              reduction technique that rearranges fuels in order to lower fire
+              intensity and flame length. Mowing results in the brush mulched
+              which enriches soil nutrients, controls dust and noxious weed
+              spread.
             </p>
           </Accordion>
         </div>
