@@ -1,4 +1,7 @@
-.anchor {
+footer{
+  text-align: center;
+}
+/* .anchor {
   color: white !important;
   display: block;
   font-size: 0.8rem;
@@ -12,12 +15,12 @@
 }
 
 .spacer {
-
   padding: 0 15px;
+  text-align: center;
 }
 
 @media screen and (min-width: 768px) {
   .anchor span {
     display: inline !important;
   }
-}
+} */
