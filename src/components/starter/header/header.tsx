@@ -6,35 +6,31 @@ export default component$(() => {
   return (
     <header class={styles.header}>
       <div class={["container", styles.wrapper]}>
-        <div class={styles.logo}>
-          <a href="/" title="home">
-            <GlickLogo/>
-            <span>Glick Forestry</span>
+        <div>
+          <a class={["logo"]} href="/" title="home">
+            <GlickLogo />
           </a>
+          <div class={styles.logo}>
+            <a href="/" title="home">
+              <span>Glick Forestry</span>
+              <p>Professional Forest & Land Management</p>
+              <p>Serving Columbia River Gorge & Central Oregon</p>
+            </a>
+          </div>
         </div>
-        <ul>
-          <li>
-            <a
-              href="/services/"
-            >
-              Services
+        <div>
+          <ul>
+            <li>
+              <a href="/services/">Services</a>
+            </li>
+            <li>
+              <a href="/about/">About</a>
+            </li>
+            <a class={["button", styles.button]} href="/contact/">
+              Request a Consultation
             </a>
-          </li>
-          <li>
-            <a
-              href="/about/"
-            >
-              About
-            </a>
-          </li>
-          <li>
-            <a
-              href="/contact/"
-            >
-              Contact
-            </a>
-          </li>
-        </ul>
+          </ul>
+        </div>
       </div>
       <div class={["container container-purple"]}></div>
     </header>
