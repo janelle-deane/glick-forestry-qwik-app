@@ -1,6 +1,7 @@
 import { component$, useStyles$ } from "@builder.io/qwik";
 import DSC09678_Original from "~/media/DSC09678_Original.jpg?jsx";
 import aboutCss from "./about.css?inline";
+import { CTA } from "~/components/starter/ctaBtn/cta";
 
 export default component$(() => {
   useStyles$(aboutCss);
@@ -38,6 +39,7 @@ export default component$(() => {
           to take steps to increase community preparedness.
           <br />
         </p>
+        <CTA/>
       </div>
     </section>
   );
