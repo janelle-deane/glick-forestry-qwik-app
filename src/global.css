@@ -8,12 +8,14 @@
 
 :root {
   --qwik-dark-blue: #006ce9;
+  --qwik-dark-green: #183A2A;
   --qwik-light-blue: #18b6f6;
   --qwik-light-purple: #ac7ff4;
   --qwik-dark-purple: #713fc2;
   --qwik-dirty-black: #1d2033;
   --qwik-dark-background: #151934;
-  --qwik-dark-text: #ffffff;
+  --qwik-dark-text: #F5F2E9;
+  
 }
 
 html {
