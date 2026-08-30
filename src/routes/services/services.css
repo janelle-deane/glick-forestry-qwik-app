@@ -9,6 +9,9 @@
     padding: 10px;
     text-align:center;
 }
+.cta{
+  text-align: center;
+}
 @media screen and (max-width: 768px) {
     .hero {
         height: 50vh;
