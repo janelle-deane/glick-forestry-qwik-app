@@ -1,0 +1,29 @@
+a.button,
+button {
+  background: var(--qwik-dark-green);
+  border: none;
+  border-radius: 4px;
+  color:#F5F2E9;
+  cursor: pointer;
+  font-size: 0.8rem;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+a.button.button-dark,
+button.button-dark {
+  background: var(--qwik-dirty-black);
+}
+
+a.button.button-small,
+button.button-small {
+  padding: 15px 25px;
+}
+
+@media screen and (min-width: 768px) {
+  a.button,
+  button {
+    font-size: 1rem;
+  
+  }
+}
