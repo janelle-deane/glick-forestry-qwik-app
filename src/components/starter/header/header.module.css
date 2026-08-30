@@ -21,11 +21,9 @@
     font-size: 13px;
 }
 .header ul {
-  margin: 15px;
-  padding: 15px;
   list-style: none;
   display: flex;
-  gap: 50px;
+  gap: 20px;
 }
 
 .header li {
