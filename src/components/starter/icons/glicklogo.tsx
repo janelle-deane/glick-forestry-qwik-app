@@ -1,6 +1,6 @@
 export const GlickLogo = ({
-  width = 32,
-  height = 32,
+  width = 64,
+  height = 64,
 }: {
   width?: number;
   height?: number;
