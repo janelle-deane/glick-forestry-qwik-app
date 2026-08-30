@@ -1,6 +1,7 @@
 import { component$, useStyles$ } from "@builder.io/qwik";
 import type { DocumentHead } from "@builder.io/qwik-city";
 
+import { CTA } from "~/components/starter/ctaBtn/cta";
 import { Accordion } from "~/components/starter/accordian/accordian";
 import { TractorLogo } from "~/components/starter/icons/tractor";
 import { TreesLogo } from "~/components/starter/icons/trees";
@@ -18,7 +19,7 @@ export default component$(() => {
         <TractorMowing />
         <h3 class="container container-center hero-text">Services</h3>
       </div>
-
+     
       <div class="container container-flex container-center">
         <div class="">
           <Accordion>
@@ -100,6 +101,7 @@ export default component$(() => {
           </Accordion>
         </div>
       </div>
+       <CTA/>
     </>
   );
 });
